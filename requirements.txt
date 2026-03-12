@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+pypdf
+python-dotenv
+chromadb
+sentence-transformers
+streamlit
+huggingface-hub
+rank-bm25
